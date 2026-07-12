@@ -4,6 +4,8 @@ Lumenize is a cross-platform payment project built on the **Stellar Network** �
 
 > Built as a hackathon project by [Farhan N](mailto:farhannix9@gmail.com)
 
+🌐 **Live:** [lumenize-ten.vercel.app](https://lumenize-ten.vercel.app)
+
 ---
 
 ## What Is Lumenize?
@@ -157,7 +159,7 @@ e:/Lumenize/
 
 **Farhan N** — Founder & Solo Developer  
 📧 [farhannix9@gmail.com](mailto:farhannix9@gmail.com)  
-🌐 [lumenize.app](https://lumenize.app)
+🌐 [lumenize-ten.vercel.app](https://lumenize-ten.vercel.app)
 
 ---
 

@@ -4,7 +4,18 @@ Lumenize is a cross-platform payment project built on the **Stellar Network** �
 
 > Built as a hackathon project by [Farhan N](mailto:farhannix9@gmail.com)
 
-🌐 **Live:** [lumenize-ten.vercel.app](https://lumenize-ten.vercel.app)
+---
+
+## 🔗 Links
+
+| | Link |
+|--|------|
+| 🌐 **Landing Page (Live)** | [lumenize-ten.vercel.app](https://lumenize-ten.vercel.app) |
+| 📱 **Android App (APK)** | [Download via Google Drive](https://drive.google.com/drive/folders/1MpIBBWcUF4OwWNt6qKo1imMXK0PyXgI3?usp=sharing) |
+| 🎬 **Demo Video** | [Watch on YouTube](https://youtu.be/Q0eDPNpcoZs) |
+| 📊 **Pitch Deck** | [View on Canva](https://canva.link/ddmma8iwgr9vcct) |
+| 💻 **Landing Page Repo** | [Lumenize-LP](https://github.com/xRecodz/Lumenize-LP) |
+| 📦 **Android App Repo** | [Lumenize-APK](https://github.com/xRecodz/Lumenize-APK) |
 
 ---
 
@@ -25,11 +36,6 @@ Traditional international money transfers are slow (1–5 business days), expens
 |----------|-------|--------|
 | Android App | Kotlin | ✅ Available |
 | Web Dashboard | Next.js 16, React 19, TypeScript | ✅ Live |
-
-### Download the Android App
-📦 [Download APK (Google Drive)](https://drive.google.com/drive/folders/1MpIBBWcUF4OwWNt6qKo1imMXK0PyXgI3?usp=sharing)
-
-Requires Android 8.0 (Oreo) or higher.
 
 ---
 
@@ -113,7 +119,7 @@ npm run start
 ## Project Structure
 
 ```
-e:/Lumenize/
+Lumenize-LP/
 ├── app/
 │   ├── layout.tsx              # Root layout + global metadata
 │   ├── page.tsx                # Landing page
